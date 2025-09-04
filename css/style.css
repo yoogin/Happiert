@@ -1,0 +1,402 @@
+@charset"utf-8";
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap');
+@font-face {
+    font-family: 'SUIT';
+    src: url('https://cdn.jsdelivr.net/gh/sunn-us/SUIT/fonts/variable/woff2/SUIT-Variable.woff2') format('woff2-variations');
+    font-weight: 100 900;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'SUIT-R';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Regular.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/*reset*/
+*{padding: 0; margin: 0;}
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, tbody, tfoot, thead, tr, th, td{margin:0;padding:0;}
+h1, h2, h3, h4, h5, h6 {font-weight: 700; font-size: inherit;}
+a {color:inherit; text-decoration: none;}
+img {vertical-align: middle;}
+a img {border: none;}
+li {list-style: none;}
+address, em, i {font-style: normal;}
+
+/* layout */
+body {font-family: 'SUIT-R', sans-serif; color: rgb(190, 32, 31); background: rgb(247, 246, 242); font-size: 18px; letter-spacing: -1px; font-weight: 400;}
+.wrap {position: relative; margin: 0 auto; overflow: hidden;}
+
+header {position: fixed; width: 100%; z-index: 300; opacity: 1; }
+header.hide {top: -120px; opacity: 0; }
+header .high {text-align: center; background: rgb(190, 32, 31); color: #fff; padding: 13px 0; font-size: 15px; letter-spacing: 0px}
+header .innerHeader { display: flex; justify-content: space-between; width: 92%; margin: 0 auto; align-items: center; height: 100px; line-height: 100px; }
+
+header .innerHeader .gnb {display: flex; justify-content: space-between; width: 29%; font-weight: 800; font-size: 19px; letter-spacing: 1px; }
+header .innerHeader .gnb li a{position: relative; display: inline-block;}
+header .innerHeader .menu img {display: none;}
+header .innerHeader .gnb li a:before {content: ''; width: 0px; height: 2px; background: rgb(190, 32, 31); position: absolute; bottom: 30px; left: 0; transition: all 0.3s;}
+header .innerHeader .gnb li:hover a:before ,.header .innerHeader .gnb li:focus a:before  {width: 100%;}
+header .innerHeader .logo {width: 20%; justify-content: center; align-items: center;display: flex;}
+header .innerHeader .logo img {text-align: center; width: 160px; height: auto;}
+header .innerHeader .tnb {display: flex; justify-content: flex-end; width: 29%;}
+header .innerHeader .tnb li {padding-left: 30px;}
+
+/* 공통요소 */
+.inner {width: 92%; margin: 90px auto;}
+.space1560 {display: none;}
+.space1440 {display: none;}
+.space1600 {display: none;}
+.space1700 {display: none;}
+.space1200 {display: none;}
+.full {display: none;}
+.mainpic2 {display: none;}
+.space768 {display: none;}
+.menu {display: none;}
+
+/* main */
+.main .mainpic {width: 100%; height: 100%;}
+.main .mainpic img{width: 100%; height: 100%; object-fit: cover; display: block;}
+.main .mainpic2 {width: 100%; height: 100%;}
+.main .mainpic2 img{width: 100%; height: 100%; object-fit: cover; display: block;}
+.main .mainLetter {position: absolute; left: 76px; top: 231px; color: #fff; }
+.main .mainLetter .mainTit {font-family: 'SUIT-R', sans-serif;font-size: 49px; font-weight: 800; letter-spacing: -1px; line-height: 1.3;}
+.main .mainLetter .mainTxt{font-size: 20px; font-weight: 400; padding-top: 40px; }
+
+/* cont */
+.cont .swiper-wrapper {display: flex; justify-content: space-between;}
+.cont .swiper-wrapper .swiper-slide {width: 31.8%; }
+.cont .swiper-wrapper .swiper-slide a .name {font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; margin: 20px 0 5px; transition: all 0.3s; }
+.cont .swiper-wrapper .swiper-slide a .name:hover {color: rgba(190, 32, 31, 0.4); transition: all 0.4s;}
+.cont .swiper-wrapper .swiper-slide a .price {font-size: 19px; font-weight: 800;}
+.cont .swiper-wrapper .swiper-slide a .won {font-size: 19px; font-weight: 600; position: relative; text-decoration: line-through;  color: rgba(190, 32, 31, 0.4);}
+.cont .swiper-wrapper .swiper-slide a p.img {max-width: 100%;}
+.cont .swiper-wrapper .swiper-slide a p.img img {width: 100%; height: 100%; object-fit: cover;}
+.cont .swiper-wrapper .swiper-slide a .off {display: block; margin: 20px 0; border: 1px solid rgb(190, 32, 31); padding: 7px 18px;  width: fit-content; border-radius: 30px; font-size: 16px; font-weight: 500;}
+
+/* loop */
+.loop .loopRight {white-space: nowrap; letter-spacing: -6px;}
+.loop .loopRight span {font-family: 'SUIT', sans-serif;font-size: 180px; font-weight: 500; position: relative; margin-right: 250px;}
+.loop .inner .list {display: flex; flex-wrap: wrap; justify-content: space-between; margin: 100px 0;}
+.loop .inner .list li {width: 31.8%;}
+.loop .inner .list li p.img {display: flex; align-items: center; justify-content: center;}
+.loop .inner .list li p.img img {width: 100%; height: 100%; object-fit: cover;}
+.loop .inner .list li:nth-child(4), .loop .inner .list li:nth-child(5), .loop .inner .list li:nth-child(6) {padding-top: 40px;}
+.loop .inner .list li .txtBox {padding: 60px 20px;width: 100%; height: 100%; box-sizing: border-box; display: flex; flex-direction: column;}
+.loop .inner .list li:nth-child(4) .txtBox{padding-left: 0;}
+.loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 60px; font-weight: bold; margin-bottom: 20px; letter-spacing: -3px; font-weight: 700;}
+.loop .inner .list li:nth-child(3) p.listTxt, .loop .inner .list li:nth-child(4) p.listTxt {letter-spacing: -0.5px;  line-height: 1.4; font-size: 19px;}
+.loop .inner .list li .moreBtn {border: 1px solid  rgb(190, 32, 31); border-radius: 30px; padding: 8px 35px;display: inline-block; margin-top: auto;font-family: 'SUIT', sans-serif; font-size: 22px; font-weight: 700; transition: all 0.3s; align-self: flex-start;}
+.loop .inner .list li .moreBtn:hover {background:  rgb(190, 32, 31); color: #fff; transition: all 0.4s;}
+
+/* fast */
+.fast .inner .topBar {display: flex; justify-content: space-between; width: 100%; margin: 120px auto;}
+.fast .inner .fastTxt {font-family: 'SUIT', sans-serif; font-weight: 500; font-size: 120px;  letter-spacing: -4px; width: 80%;}
+.fast .inner .fastTxt .txt span {border: 2px solid  rgb(190, 32, 31); border-radius: 85px; padding: 0 70px; display: inline-block;}
+.fast .inner .topBar .img {align-items: center; display: flex; justify-content: flex-end;}
+.fast .txtBox {position: relative;}
+.fast .txtBox p.img {width: 100%; height: 100%;}
+.fast .txtBox p.img img {width: 100%; height: 100%; object-fit: cover;}
+.fast .txtBox .innertxt {position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); text-align: center; color: #fff;}
+.fast .txtBox .innertxt .tit {font-size: 65px; font-weight: 800; margin-bottom: 20px;}
+.fast .txtBox .innertxt .txt {font-size: 20px; line-height: 1.4; margin-bottom: 70px;}
+.fast .txtBox .innertxt .moreBtn {font-family: 'SUIT', sans-serif; border: 1px solid #fff; padding: 8px 30px; border-radius: 85px; display: inline-flex; font-size: 23px; font-weight: 600; transition: all 0.3s; width: fit-content; flex-direction: column;}
+.fast .txtBox .innertxt .moreBtn:hover {background: #fff; color: rgb(190, 32, 31); transition: all 0.4s;}
+.fast .txtBox .topQna {position: fixed; top: 80%; right: 2%; flex-direction: column; display: flex; }
+.fast .txtBox .topQna .topBtn {padding-bottom: 10px;}
+
+
+/* footer */
+footer {background: rgb(190, 32, 31); color: #fff;}
+footer .inner {margin: 0 auto; padding: 100px 0;}
+footer .inner .footerLogo {margin-bottom: 50px;}
+footer .inner .contents {display: flex; justify-content: space-between; font-size: 20px; align-items: flex-start;}
+footer .inner .contents li:nth-child(1) {width: 45%;  font-weight: 300;}
+footer .inner .contents li:nth-child(2) {width: 18%;}
+footer .inner .contents li:nth-child(3) {width: 18%;}
+footer .inner .contents .tit {font-size: 30px;font-weight: 800; margin-bottom: 30px;}
+footer .inner .contents .info {line-height: 1.5; margin-bottom: 40px;}
+footer .inner .contents li:nth-child(2) .guide li {border-bottom: 1px solid #fff; display: block; width: 100%; padding: 12px 0; font-size: 21px;}
+footer .inner .contents .text {font-size: 30px; margin-bottom: 8px;}
+footer .inner .contents .desc {font-size: 19px; margin-bottom: 30px;}
+footer .inner .contents .contact{font-size: 19px; line-height: 1.5;}
+
+
+@media screen and (max-width:1700px){
+    br.full {display: none;}
+    br.space1600 {display: block;}
+    br.space1700 {display: block;}
+    .space768 {display: none;}
+
+    .inner {width: 90%;}
+    header .innerHeader {width: 90%;}
+    header .innerHeader .gnb {font-size: 19px; width: 31%; letter-spacing: 0px;}
+    header .innerHeader .tnb {width: 31%;}
+    .main .mainLetter .mainTit {font-size: 49px; letter-spacing: -3px;}
+    .main .mainLetter .mainTxt {font-size: 19px; padding-top: 35px;}
+    .cont .swiper-wrapper .swiper-slide a .name {font-size: 19px;}
+    .cont .swiper-wrapper .swiper-slide a .price, .cont .object li a .won {font-size: 18px;}
+    .cont .swiper-wrapper .swiper-slide a .off {margin: 17px 0; padding: 7px 18px;font-size: 15px;}
+    .loop .loopRight {letter-spacing: -1px;}
+    .loop .loopRight span {font-size: 158px;}
+    .loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 57px;}
+    .loop .inner .list li:nth-child(3) p.listTxt, .loop .inner .list li:nth-child(4) p.listTxt {font-size: 18px;}
+    .loop .inner .list li .moreBtn {padding: 8px 30px; font-size: 20px;}
+    .loop .inner .list li .txtBox {padding: 50px 20px;}
+    .fast .inner .fastTxt {font-size: 115px;}
+    .fast .txtBox .innertxt .tit {font-size: 57px;}
+    .fast .txtBox .innertxt .txt {font-size: 19px;}
+    .fast .txtBox .innertxt .moreBtn {font-size: 21px; padding: 7px 28px;}
+    footer .inner .contents li:nth-child(1) {width: 49%; font-size: 19px;}
+    footer .inner .contents li:nth-child(2) {width: 20%;}
+    footer .inner .contents li:nth-child(3) {width: 19%; }
+    footer .inner .contents .contact {font-size: 18px;}
+    footer .inner .contents .text {font-size: 26px;}
+}
+
+@media screen and (max-width:1600px){
+    br.full {display: none;}
+    br.space1600 {display: block;}
+    br.space1560 {display: none;}
+    br.none {display: none;}
+    .space768 {display: none;}
+    .inner {width: 90%;}
+    header .innerHeader {width: 90%;}
+    header .innerHeader .gnb {font-size: 19px; width: 33%; letter-spacing: 0px;}
+    header .innerHeader .tnb {width: 33%;}
+    .main .mainLetter .mainTit {font-size: 46px; letter-spacing: -3px;}
+    .main .mainLetter .mainTxt {font-size: 18px;}
+    .cont .swiper-wrapper .swiper-slide a .name {font-size: 18px;}
+    .cont .swiper-wrapper .swiper-slide a .price, .cont .object li a .won {font-size: 17px;}
+    .cont .swiper-wrapper .swiper-slide a .off {margin: 17px 0; padding: 6px 16px;font-size: 14px;}
+    .loop .loopRight {letter-spacing: -1px;}
+    .loop .loopRight span {font-size: 158px;}
+    .loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 53px;}
+    .loop .inner .list li:nth-child(3) p.listTxt, .loop .inner .list li:nth-child(4) p.listTxt {font-size: 17px;}
+    .loop .inner .list li .moreBtn {padding: 7px 29px; font-size: 20px;}
+    .loop .inner .list li .txtBox {padding: 50px 20px;}
+    .fast .inner .fastTxt {font-size: 110px; line-height: 1.2;}
+    .fast .txtBox .innertxt .tit {font-size: 54px;}
+    .fast .txtBox .innertxt .txt {font-size: 18px;}
+    .fast .txtBox .innertxt .moreBtn {font-size: 19px; padding: 7px 26px;}
+    .fast .inner.motion .topBar img {width: 87%;}
+    footer .inner .contents .tit {font-size: 27px;}
+    footer .inner .contents li:nth-child(1) {width: 50%; font-size: 17px;}
+    footer .inner .contents .text {font-size: 26px;}
+    footer .inner .contents li:nth-child(2) .guide li {font-size: 18px;}
+    footer .inner .contents .desc {font-size: 17px;}
+    footer .inner .contents .contact {font-size: 17px;}
+}
+/* 여기까지함 */
+@media screen and (max-width:1560px){
+    br.full {display: none;}
+    br.space1560 {display: block;}
+    br.space1600 {display: block;}
+    .space768 {display: none;}
+    .loop .loopRight {letter-spacing: -1px;}
+    .loop .loopRight span {font-size: 158px;}
+    footer .inner .contents .contact {font-size: 16px;}
+}
+@media screen and (max-width:1440px){
+    br.full {display: none;}
+    br.space1600 {display: block;}
+    br.space1560 {display: none;}
+    br.none {display: block;}
+    .space768 {display: none;}
+    header .innerHeader .gnb {font-size: 17px; width: 32%;}
+    .main .mainLetter {left: 70px; top: 210px;}
+    .main .mainLetter .mainTit {font-size: 43px;}
+    .main .mainLetter .mainTxt {font-size: 17px;}
+    header .innerHeader .tnb {width: 32%;}
+    header .innerHeader .tnb li {padding-left: 25px;}
+    .cont .swiper-wrapper .swiper-slide a .name {font-size: 16px; margin: 15px 0 2px;}
+    .cont .swiper-wrapper .swiper-slide a .price, .cont .object li a .won {font-size: 16px;}
+    .cont .swiper-wrapper .swiper-wrapper a .off {margin: 15px 0; padding: 5px 14px;}
+    .loop .loopRight span {font-size: 145px;}
+    .loop .inner .list li .txtBox {padding: 50px 16px;}
+    .loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 48px;}
+    .loop .inner .list li:nth-child(3) p.listTxt, .loop .inner .list li:nth-child(4) p.listTxt {font-size: 16px;}
+    .loop .inner .list li .moreBtn {padding: 6px 24px; font-size: 19px;}
+    .fast .inner .fastTxt {font-size: 104px;}
+    .fast .inner.motion .topBar img {width: 80%;}
+    .fast .txtBox .innertxt .tit {font-size: 48px;}
+    .fast .txtBox .innertxt .txt {font-size: 16px; line-height: 1.5;}
+    .fast .txtBox .innertxt .moreBtn {font-size: 18px; padding: 6px 25px;}
+    footer .inner {padding: 60px 0;}
+    footer .inner .contents .tit {font-size: 25px; margin-bottom: 21px;}
+    footer .inner .contents li:nth-child(1) {font-size: 16px;}
+    footer .inner .contents .info {margin-bottom: 32px;}
+    footer .inner .contents li:nth-child(2) .guide li {font-size: 17px; padding: 10px 0;}
+    footer .inner .contents .text {font-size: 25px;}
+    footer .inner .contents .desc {font-size: 16px;}
+    footer .inner .contents .contact {font-size: 16px;}
+}
+
+@media screen and (max-width:1380px){
+    br.space1440 {display: none;}
+    .space768 {display: none;}
+    header .innerHeader .gnb {font-size: 16px; width: 31%;}
+    header .innerHeader .tnb {width: 31%;}
+    .main .mainLetter .mainTit {font-size: 39px;}
+    .main .mainLetter .mainTxt {font-size: 15px; padding-top: 30px;}
+    .cont .swiper-wrapper .swiper-slide a .name {font-size: 15px;}
+    .cont .swiper-wrapper .swiper-slide a .off {margin: 11px 0; font-size: 13px;}
+    .loop .loopRight span {font-size: 132px;}
+    .loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 46px; margin-bottom: 12px;}
+    .loop .inner .list li:nth-child(3) p.listTxt, .loop .inner .list li:nth-child(4) p.listTxt {font-size: 15px;}
+    .loop .inner .list li .moreBtn {font-size: 17px;}
+    .fast .inner .fastTxt {font-size: 97px;}
+    .fast .inner.motion .topBar img {width: 74%;}
+    .fast .txtBox .innertxt .tit {font-size: 45px;}
+    .fast .txtBox .innertxt .txt {font-size: 15px;}
+    .fast .txtBox .innertxt .moreBtn {font-size: 16px;}
+    footer .inner .contents .tit {font-size: 23px;}
+    footer .inner .contents li:nth-child(1) {font-size: 15px; width: 48%;}
+    footer .inner .contents .info {margin-bottom: 28px;}
+    footer .inner .contents li:nth-child(2) {width: 18%;}
+    footer .inner .contents li:nth-child(2) .guide li {font-size: 15px;}
+    footer .inner .contents .text {font-size: 22px; margin-bottom: 5px;}
+    footer .inner .contents .desc {font-size: 15px;}
+    footer .inner .contents .contact {font-size: 15px;}
+}
+
+@media screen and (max-width:1200px){
+    header .high{font-size: 14px;}
+    header .innerHeader .gnb {width: 33%; font-size: 15px;}
+    header .innerHeader .tnb {width: 33%;}
+    .main .mainLetter .mainTit {font-size: 35px;}
+    .main .mainLetter {left: 60px; top: 192px;}
+
+    /* .cont .swiper-wrapper {overflow-x: auto; display: flex; justify-content: flex-start;} */
+    .cont .swiper-wrapper .swiper-slide {width: 340px;}
+    .cont .swiper-wrapper .swiper-slide a .name {font-size: 14px; margin: 13px 0 0 ;}
+    .cont .swiper-wrapper .swiper-slide a .price, .cont .object li a .won {font-size: 14px;}
+    .cont .swiper-wrapper .swiper-slide a .off {margin: 10px 0; font-size: 12px; padding: 4px 12px;}
+    .loop .inner .list li:nth-child(3) p.listTit, .loop .inner .list li:nth-child(4) p.listTit {font-size: 42px;}
+    .space1200 {display: block;}
+    .space768 {display: none;}
+    .fast .inner .fastTxt {font-size: 88px;}
+    .fast .txtBox .innertxt .tit {font-size: 42px;}
+    .fast .txtBox .innertxt .txt {font-size: 14px; margin-bottom: 50px;}
+    .fast .txtBox .innertxt .moreBtn {padding: 5px 22px;}
+    footer .inner .contents .tit {font-size: 21px;}
+    footer .inner .contents li:nth-child(1) {font-size: 14px;}
+    footer .inner .contents .text {font-size: 21px;}
+    footer .inner .contents .contact {font-size: 14px;}
+    .main .mainpic img {height: 800px;}
+    .fast .txtBox p.img img {height: 500px;}
+    .swiper-slide {width: 280px; box-sizing: border-box;}
+
+}
+
+@media screen and (max-width:1165px){
+    .fast .inner .fastTxt {font-size: 76px;}
+}
+
+@media screen and (max-width:1024px){
+    .space1560 {display: none;}
+    .space1440 {display: none;}
+    .space1600 {display: none;}
+    .space1700 {display: none;}
+    .space1200 {display: none;}
+    .full {display: none;}
+    .space768 {display: none;}
+    header .innerHeader .gnb {display: none;}
+    header .innerHeader .menu {width: 25%;}
+    header .innerHeader .menu img {display: block;}
+    header .innerHeader .tnb li:first-child {display: none;}
+    header .innerHeader .tnb {width: 25%;}
+    .main .mainpic img {height: 1252px;}
+    .main .mainLetter {top:176px; left: 50%; transform: translateX(-50%); color: rgb(190, 32, 31); text-align: center;}
+    .main .mainLetter .mainTxt {padding-top: 16px;}
+
+    .cont .inner {min-width: 1200px;}
+    .cont .inner {overflow-x: hidden; flex-wrap: nowrap; width: auto;min-width: 100%; margin: 90px 40px;}
+    .loop .inner .list li:nth-child(2), .loop .inner .list li:nth-child(6) {display: none;}
+    .loop .inner .list li {width: 48%;}
+    .fast .inner .fastTxt {font-size: 73px;}
+    footer .inner {position: relative;}
+    footer .inner .contents {display: block;}
+    footer .inner .contents .info {line-height: 1.8; border-bottom: 1px solid rgba(255, 255, 255, 0.4); padding-bottom: 30px;}
+    footer .inner .contents .tit {display: none;}
+    footer .inner .contents li:last-child {display: none;}
+    footer .inner .contents .guide {display:flex; justify-content: flex-start; align-items: flex-start;}
+    footer .inner .contents li:nth-child(1) {width: 100%;}
+    footer .inner .contents li:nth-child(1) .copyright {position: absolute; bottom: 0;left: 0; width: 100%; padding-bottom: 20px;}
+    .short {display: none;}
+    footer .inner .contents li:nth-child(2) {width: 100%;}
+    footer .inner .contents ul.guide li{white-space: nowrap; border-bottom: none !important; list-style: none;}
+    footer .inner .contents ul.guide li a {display: inline-block; text-decoration: none;}
+}
+
+@media screen and (max-width:768px){
+    .space1560 {display: none;}
+    .space1440 {display: none;}
+    .space1600 {display: none;}
+    .space1700 {display: none;}
+    .space1200 {display: none;}
+    .space768 {display: block;}
+    .full {display: block;}
+
+    .mainpic2 {display: block;}
+    .mainpic {display:none;}
+    .main .mainLetter {width: 100%;}
+    .main .mainLetter .mainTit {font-size: 40px;}
+    .cont .inner {overflow-x: auto; flex-wrap: nowrap; width: auto;min-width: 100%; }
+    .loop .inner .list {flex-wrap: wrap;}
+    .loop .inner .list li {width: 100%;}
+    .list li:nth-child(4) {order: 5;}
+    .list li:nth-child(5) {order: 4;}
+    .loop .inner .list li .moreBtn {margin-top: 30px;}
+    .fast .inner .topBar {position: relative;}
+    .fast .inner .fastTxt {font-size: 58px; width: 100%;  text-align: center; }
+    .fast .inner .fastTxt .txt {width: 100%; display: inline-block; }
+    .fast .inner .topBar .img {position: absolute; display: block; top: 27%; left: 56%;}
+    .fast .inner.motion .topBar img {width: 30%;}
+    .fast .inner .fastTxt .txt span {padding: 0 33px; margin-right: 139px;}
+    .fast .txtBox .innertxt {width: 100%;}
+    footer .inner .footerLogo {width: 30%;}
+    footer .inner .footerLogo a img {width: 100%;height: 100%;}
+    footer .inner .contents li:nth-child(1) {font-size: 12px;}
+    .loop .inner .list li .txtBox {padding: 20px 0;}
+    .loop .inner .list li:nth-child(4), .loop .inner .list li:nth-child(5), .loop .inner .list li:nth-child(6) {padding-top: 0;}
+    .loop .inner .list li:nth-child(3) {margin-bottom: 50px;}
+    }
+
+
+
+@media screen and (max-width:480px){
+    header .innerHeader {}
+    
+    header .innerHeader .logo img {width: 92px;}
+    header .innerHeader .tnb li a img {width: 20px;}
+    header .innerHeader .tnb li:nth-child(1) {display: none;}
+    .main .mainLetter .mainTit {font-size: 27px;}
+    .main .mainLetter .mainTit {}
+}
+
+
+
+
+
+/* animaition */
+@keyframes spin {
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+.fast .inner.motion .topBar img {animation: spin 10s linear infinite;}
+
+@keyframes loop {
+    0% {transform: translateX(0%);}
+    100% {transform: translateX(-100%);}
+}
+.loop .loopRight { animation: loop 60s linear infinite;}
+
+/* @keyframes scroll {
+    0% {width: 25%; transform: translateY(-100px); opacity: 1;}
+    50% {width: 50%; transform: translateY(-100px);opacity: 1;}
+    100% {opacity: 0;}
+}
+/* header {animation-name: scroll; transition: all 0.4s; animation-duration: 1s;} */
+/* header.hide .innerFirst.motion {animation-name: scroll; transition: all 0.4s;animation-duration:5s;} */ 
